@@ -9,17 +9,18 @@ Super simple app to test LaunchDarkly syslog log drain with Render.
 **Get your Client-side ID:**
 1. Go to https://app.launchdarkly.com
 2. Log in (or create account if needed)
-3. **Enable Observability:**
-   - Click your account name (bottom left)
-   - Go to **Billing**
-   - Find **Observability** section
-   - Click **Enable** (it's free during early access!)
-4. **Get your Client-side ID:**
-   - Click project dropdown (top left)
+3. **Get your Client-side ID:**
+   - Click project dropdown (top left) 
    - Select **Project settings**
    - Click **Environments** tab
    - Copy the **Client-side ID** (looks like: `62axxxxxxxxxxxxx`)
    - Save this - you'll need it in step 3!
+
+**About Observability:**
+- Observability may already be enabled by default
+- You can check by looking for **Observe** in the left sidebar
+- If you don't see it, you might need to request access from your account admin
+- The logs feature works as long as you have a valid Client-side ID!
 
 ### 2. Deploy to Render
 - Render Dashboard → https://dashboard.render.com
